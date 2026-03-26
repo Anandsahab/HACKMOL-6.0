@@ -1,6 +1,25 @@
-instance
-uploads
-audio
-my-env
-__pycache__
-.vscode
+# Environments
+my-env/
+venv/
+.venv/
+env/
+
+# Secrets & Config
+.env
+instance/
+.vscode/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Project specific uploads & Database
+static/uploads/
+static/audio/
+database.db
+
+# OS specific files
+.DS_Store
+thumbs.db

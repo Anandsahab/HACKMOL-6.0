@@ -438,7 +438,8 @@ h5{
     const m = getSelectedValue(minCol);
     const s = getSelectedValue(secCol);
     document.getElementById("timerDisplay").textContent =
-      ${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')};
+      `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`
+
   }
 
   function startTimer() {
@@ -460,7 +461,8 @@ h5{
       const s = totalSeconds % 60;
 
       document.getElementById("timerDisplay").textContent =
-        ${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')};
+        `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`
+
     }, 1000);
   }
 

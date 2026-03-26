@@ -24,7 +24,14 @@ app.config["SECRET_KEY"] = "welcome"
 
 db = SQLAlchemy(app)
 
-API_KEY = "AIzaSyCcT4Ncr-vVVb6GZEvNlkLXnmDWSLbiS4E"
+import os
+from dotenv import load_dotenv
+
+# Load the variables from the .env file
+load_dotenv()
+
+# Get the key safely
+API_KEY = os.getenv("GEMINI_API_KEY")
 
 login_manager = LoginManager()
 login_manager.init_app(app)
